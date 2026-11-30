@@ -7,6 +7,10 @@ Classic putt putt, player with the least amount of hits wins!
 ## How to Play:
 1. Clone this repository
 2. Install pygame-ce with pip install pygame-ce
-3. run game.py, python3 game.py
+3. Run game.py, python3 game.py
 ---
+1. Choose either single or multiplayer
+2. Click your mouse down on the ball, the longer you hold the more power you hit it with
+3. Avoid the obstacles and good luck
 
+## Game Features:
