@@ -10,3 +10,4 @@ helo
 2. Install pygame-ce with pip install pygame-ce
 3. run game.py, python3 game.py
 
+
