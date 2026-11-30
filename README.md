@@ -7,4 +7,4 @@ Classic putt putt, player with the least amount of hits wins!
 1. Clone this repository
 2. Install pygame-ce with pip install pygame-ce
 3. run game.py, python3 game.py
----
+
