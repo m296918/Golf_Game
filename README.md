@@ -12,5 +12,4 @@ Classic putt putt, player with the least amount of hits wins!
 1. Choose either single or multiplayer
 2. Click your mouse down on the ball, the longer you hold the more power you hit it with
 3. Avoid the obstacles and good luck
-
 ## Game Features:
